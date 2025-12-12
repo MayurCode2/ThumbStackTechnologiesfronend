@@ -1,0 +1,128 @@
+/* SIDEBAR.CSS - Sidebar navigation styles */
+
+.sidebar {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 4rem;
+  bottom: 0;
+  width: 16rem;
+  background-color: white;
+  border-right: 1px solid var(--color-ink-100);
+  overflow-y: auto;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.sidebar-content {
+  flex: 1;
+  padding: 1.5rem 0;
+}
+
+.sidebar-section {
+  padding: 0 1rem;
+  margin-bottom: 2rem;
+}
+
+.sidebar-section-title {
+  padding: 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-400);
+  margin-bottom: 0.75rem;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  color: var(--color-ink-600);
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.nav-item:hover {
+  color: var(--color-ink-900);
+  background-color: var(--color-ink-50);
+}
+
+.nav-item.active {
+  color: var(--color-terracotta);
+  background-color: rgba(196, 93, 62, 0.05);
+  font-weight: 500;
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 1.5rem;
+  background-color: var(--color-terracotta);
+  border-radius: 0 2px 2px 0;
+}
+
+.nav-item svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.status-indicator {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-indicator-mustard {
+  background-color: var(--color-mustard);
+}
+
+.status-indicator-navy {
+  background-color: var(--color-navy);
+}
+
+.status-indicator-sage {
+  background-color: var(--color-sage);
+}
+
+.sidebar-footer {
+  padding: 1rem;
+  border-top: 1px solid var(--color-ink-100);
+}
+
+.sidebar-tip {
+  padding: 0.75rem;
+  background-color: var(--color-parchment-100);
+  border-radius: 0.5rem;
+}
+
+.sidebar-tip-label {
+  font-size: 0.75rem;
+  color: var(--color-ink-500);
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-tip-text {
+  font-size: 0.875rem;
+  color: var(--color-ink-700);
+}

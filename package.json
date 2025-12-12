@@ -1,0 +1,23 @@
+{
+  "name": "personal-book-manager",
+  "version": "1.0.0",
+  "description": "A personal space for readers to log books, reflect on habits, and rediscover favorite authors",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "js-cookie": "^3.0.5",
+    "next": "14.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.3"
+  }
+}
